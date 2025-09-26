@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "ollama-qwen-mcp": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["run", "python", "-m", "ollamamcp.server"],
+      "cwd": "/Users/tithos/Dev/Python/ollamaMCP",
+      "env": {
+        "OLLAMA_API_KEY": "7e63e108d19e4126b0727066f2d73c6b.xBQZFdhyZzaqORNWpKriTzzA",
+        "OLLAMA_HOST": "http://localhost:11434"
+      }
+    }
+  }
+}
